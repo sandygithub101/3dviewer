@@ -1,0 +1,6 @@
+{
+  "name": "3D Product Studio - MERN & Three.js Viewer",
+  "description": "Production-grade 3D product visualizer built with React, Three.js, Express, and MongoDB. Features model upload, PBR material customization, HDRI environments, interactive hotspots, and saved configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
